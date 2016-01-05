@@ -32,5 +32,5 @@ Popt provides only one script - popt:
                             logs)
       --width WIDTH         Display width in characters. Default is 120.
 
-Resulting textual log is printed to sys.stdout.
+Resulting textual log is printed to sys.stdout. Skipping timestamps is useful if you want to make diffs of two different test runs.
 
